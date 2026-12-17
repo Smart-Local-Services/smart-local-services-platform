@@ -208,7 +208,7 @@ To prevent this, we will develop and train a custom Natural Language Processing 
 | ----- | ----- | 
 | **Frontend** | React js | 
 | **Mobile Application** | React Native | 
-| **Backend** | ASP.NET Core, Laravel Web API | 
+| **Backend** | ASP.NET Core (mobile app)  , Laravel Web API (React JS)  | 
 | **Database** | SQL Server | 
 | **Maps & Location** | Google Maps API or Leaflet | 
 | **Artificial Intelligence** | Python | 
